@@ -1,25 +1,21 @@
 const express = require("express");
-const mongoose = require("mongoose");
 const cors = require("cors");
+
+require("./models/conexao");
+
+const livrosRoutes = require("./routes/livros");
 
 const app = express();
 
 app.use(cors());
 app.use(express.json());
 
-mongoose
-  .connect("mongodb://localhost:27017/livraria")
-  .then(() => {
-    console.log("MongoDB conectado!");
-  })
-  .catch((erro) => {
-    console.error("Erro ao conectar:", erro);
-  });
+app.use("/livros", livrosRoutes);
 
 app.get("/", (req, res) => {
   res.send("API da Livraria funcionando!");
 });
 
-app.listen(3000, () => {
-  console.log("Servidor rodando na porta 3000");
+app.listen(3030, () => {
+  console.log("Servidor rodando na porta 3030");
 });
