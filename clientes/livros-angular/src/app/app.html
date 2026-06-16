@@ -1,0 +1,27 @@
+<nav class="navbar custom-navbar">
+  <div class="container-fluid page-container">
+    <a class="navbar-brand custom-brand" routerLink="/lista">
+      <div class="brand-icon">
+        <i class="bi bi-book-half"></i>
+      </div>
+
+      <span>Sistema de Livros</span>
+    </a>
+
+    <div class="navbar-nav custom-nav">
+      <a class="nav-link custom-link" routerLink="/lista">
+        <i class="bi bi-journal-text"></i>
+
+        <span>Lista</span>
+      </a>
+
+      <a class="nav-link custom-link" routerLink="/dados">
+        <i class="bi bi-plus-circle"></i>
+
+        <span>Novo Livro</span>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<router-outlet></router-outlet>

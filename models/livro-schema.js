@@ -6,18 +6,18 @@ const LivroSchema = new mongoose.Schema({
     required: true,
   },
 
-  autor: {
-    type: String,
-    required: true,
-  },
-
-  ano: {
+  codEditora: {
     type: Number,
     required: true,
   },
 
-  genero: {
+  resumo: {
     type: String,
+    required: true,
+  },
+
+  autores: {
+    type: [String],
     required: true,
   },
 });
