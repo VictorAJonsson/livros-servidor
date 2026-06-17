@@ -1,5 +1,4 @@
 import { Injectable } from '@angular/core';
-
 import { Editora } from './editora';
 
 @Injectable({
@@ -18,7 +17,6 @@ export class ControleEditora {
 
   getNomeEditora(codEditora: number): string {
     const editora = this.editoras.find((editora) => editora.codEditora === codEditora);
-
     return editora ? editora.nome : '';
   }
 }

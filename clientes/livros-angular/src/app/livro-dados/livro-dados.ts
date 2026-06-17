@@ -1,9 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
-
 import { Livro } from '../livro';
 import { Editora } from '../editora';
-
 import { ControleLivros } from '../controle-livros';
 import { ControleEditora } from '../controle-editora';
 
@@ -15,11 +13,8 @@ import { ControleEditora } from '../controle-editora';
 })
 export class LivroDados implements OnInit {
   livro: Livro = new Livro();
-
   autores: string = '';
-
   editoras: Array<Editora> = [];
-
   mensagemErro: string = '';
 
   constructor(
@@ -44,9 +39,7 @@ export class LivroDados implements OnInit {
 
     this.servLivros.incluir({ ...this.livro }).then(() => {
       this.livro = new Livro();
-
       this.autores = '';
-
       this.router.navigate(['/lista']);
     });
   };

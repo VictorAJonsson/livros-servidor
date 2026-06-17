@@ -17,9 +17,7 @@ interface LivroMongo {
 export class ControleLivros {
   async obterLivros(): Promise<Array<Livro>> {
     const resposta = await fetch(baseURL);
-
     const dados: Array<LivroMongo> = await resposta.json();
-
     return dados.map((livroMongo) => ({
       codigo: livroMongo._id,
       codEditora: livroMongo.codEditora,
